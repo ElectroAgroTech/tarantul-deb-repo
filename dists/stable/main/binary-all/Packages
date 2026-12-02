@@ -1,14 +1,14 @@
 Package: tarantul
 Source: tarantul
-Version: 1.2.0
-Architecture: all
+Version: 1.3.0
+Architecture: arm64
 Maintainer: ya4oslav <ya4oslav@mail.com>
-Depends: nginx, python3 (>= 3.12), python3-gps, python3-websockets, python3-serial, python3-requests, python3-lgpio, libglib2.0-dev, python3-pip, python3-venv, python3-bleak, init-system-helpers
-Filename: pool/main/tarantul-1.2.0.deb
-Size: 27209292
-MD5sum: 49a4b0bf37a847dc035513012d0a1cd2
-SHA1: e343108e6348f954198e3262818290d550d03db5
-SHA256: d07bafb7be015087bdfb7ab635c30514ae89f177966de33bf77776d71453166d
+Depends: nginx, openssl, nodejs, libc6 (>= 2.34), libstdc++6, libgcc-s1, libatomic1, liblgpio1, bluez, dbus, ca-certificates, init-system-helpers, systemd (>= 245)
+Filename: pool/main/tarantul-1.3.0.deb
+Size: 59303092
+MD5sum: 1645838d9a7fe30ba3e3da1458ef4c4d
+SHA1: f3b8cb4e0ab1a1cf62a9ce3307fd67be16b11cde
+SHA256: 87fdbf3a4d8c7068fa523ec6307ca3ce36b0b2875bd931f479edb290971876f8
 Section: utils
 Priority: optional
 Homepage: tarantul.web
